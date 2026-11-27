@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STAR DEFENDER</title>
+    <link rel="stylesheet" href="index.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<main class="game-container">
+
+    <header>
+        <div class="status">
+            <span class="online-dot"></span>
+            SYSTEM ONLINE
+        </div>
+
+        <h1>STAR <span>DEFENDER</span></h1>
+        <p class="subtitle">NEON GALAXY // SPACE DEFENSE SYSTEM</p>
+    </header>
+
+    <section class="hud">
+        <div class="hud-card">
+            <span>SCORE</span>
+            <strong id="score">00000</strong>
+        </div>
+
+        <div class="hud-card">
+            <span>LIVES</span>
+            <strong id="lives">03</strong>
+        </div>
+
+        <div class="hud-card">
+            <span>WAVE</span>
+            <strong id="wave">01</strong>
+        </div>
+    </section>
+
+    <section class="game-frame">
+        <div class="game-top">
+            <span>● LIVE CONNECTION</span>
+            <span>SECTOR 07 // GALAXY</span>
+        </div>
+
+        <div class="canvas-container">
+            <canvas id="game" width="800" height="550"></canvas>
+
+            <div id="overlay" class="overlay">
+                <div class="menu-icon">✦</div>
+                <span class="menu-tag">SPACE COMBAT SYSTEM</span>
+
+                <h2 id="overlay-title">
+                    ENTER THE<br><span>GALAXY</span>
+                </h2>
+
+                <p id="overlay-text">
+                    Sua missão é proteger a galáxia.<br>
+                    Destrua os inimigos e sobreviva.
+                </p>
+
+                <button id="start-button" type="button">
+                    INICIAR MISSÃO →
+                </button>
+
+                <div class="menu-bottom">
+                    PRESS SPACE TO SHOOT
+                </div>
+            </div>
+        </div>
+
+        <div class="game-bottom">
+            <span>MISSION: DEFEND THE GALAXY</span>
+            <span>VERSION 1.1</span>
+        </div>
+    </section>
+
+    <section class="controls">
+        <div><b>A</b> <b>D</b> <span>MOVIMENTAR</span></div>
+        <div><b class="wide">SPACE</b> <span>ATIRAR</span></div>
+        <div><b>P</b> <span>PAUSAR</span></div>
+    </section>
+
+    <footer>
+        <span>STAR DEFENDER © 2026</span>
+        <span>POWERED BY NEON TECHNOLOGY</span>
+    </footer>
+
+</main>
+
+</body>
+</html>
